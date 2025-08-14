@@ -1,0 +1,14 @@
+post http://localhost:3000/courses
+Content-Type: application/json
+
+{
+    "title": "Curso de Docker"
+}
+
+###
+
+get http://localhost:3000/courses
+
+###
+
+get http://localhost:3000/courses/4
